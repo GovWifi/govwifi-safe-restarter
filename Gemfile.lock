@@ -76,7 +76,7 @@ GEM
     reline (0.6.3)
       io-console (~> 0.5)
     require_all (3.0.0)
-    rexml (3.4.4)
+    rexml (3.5.1)
     rspec (3.13.2)
       rspec-core (~> 3.13.0)
       rspec-expectations (~> 3.13.0)
@@ -152,7 +152,7 @@ DEPENDENCIES
   pry
   rake (~> 13.0.6)
   require_all (~> 3.0)
-  rexml (~> 3.4)
+  rexml (~> 3.5)
   rspec
   rubocop-govuk
   sentry-raven (~> 3.1)
