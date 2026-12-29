@@ -12,7 +12,7 @@ phases:
         commands:
             - echo Build started on `date`
             - echo "Building safe-restarter Docker image..."
-            - docker build --build-arg BUNDLE_INSTALL_CMD='bundle install --without test' -t $REPOSITORY_URI:$IMAGE_TAG .
+            - docker build --build-arg BUNDLE_INSTALL_CMD='bundle config set without test && bundle install' -t $REPOSITORY_URI:$IMAGE_TAG .
     post_build:
         commands:
             - echo "Pushing the Docker images..."
