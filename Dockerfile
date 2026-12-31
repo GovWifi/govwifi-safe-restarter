@@ -1,4 +1,4 @@
-FROM ruby:4.0.10-alpine
+FROM ruby:4.1.0-alpine
 ARG BUNDLE_INSTALL_CMD=bundle
 
 WORKDIR /usr/src/app
